@@ -22,4 +22,4 @@ This repository contains a game project developed using Scratch.
 
 ## Author
 
-Kero
+ikram
